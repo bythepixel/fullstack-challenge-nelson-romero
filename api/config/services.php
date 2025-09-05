@@ -31,4 +31,9 @@ return [
         'region' => env('AWS_DEFAULT_REGION', 'us-east-1'),
     ],
 
+    'weather' => [
+      'base_url' => env('WEATHER_BASE_URL', 'https://api.openweathermap.org/data/2.5'),
+      'key' => env('WEATHER_API_KEY'),
+    ]
+
 ];
